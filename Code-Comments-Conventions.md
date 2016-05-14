@@ -1,0 +1,1 @@
+Follow the same code comments conventions that the [Rust's Code Comments Conventions](https://github.com/rust-lang/rfcs/blob/master/text/0505-api-comment-conventions.md) project follows.
